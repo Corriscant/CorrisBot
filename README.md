@@ -135,6 +135,12 @@ The looping agent `Talker` will handle communication with the user.
 
 It acts as a standard chatbot that can create new projects.
 
+## Interface Example
+
+Example Windows Terminal layout with four agent panes:
+
+![Windows Terminal with four CorrisBot agent panes](docs/images/wt-four-agent-panels.jpg)
+
 ## Telegram Bot Commands
 
 ```text
