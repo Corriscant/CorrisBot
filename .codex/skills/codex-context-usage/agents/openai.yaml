@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Context Usage"
+  short_description: "Read Codex token/context usage"
+  default_prompt: "Use $codex-context-usage to inspect Codex token usage and decide whether to trigger handoff."
